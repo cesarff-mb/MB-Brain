@@ -1,0 +1,17 @@
+{
+  "observacao": "Lista das rotinas agendadas, atualizada quando uma rotina é criada ou muda de horário. O resultado de cada uma vem de execucoes.json.",
+  "rotinas": [
+    { "id": "mbtime-sync", "titulo": "MB Teams · sincronizar o time", "horario": "a cada 30 min, 9h–19h, seg a sex" },
+    { "id": "mbtables-figma-types", "titulo": "Checagem dos tipos do Figma (MB Tables)", "horario": "diária, 9h05" },
+    { "id": "a11y-diario", "titulo": "Checagem diária de acessibilidade", "horario": "diária, 9h31" },
+    { "id": "novos-efeitos-diario", "titulo": "MB Motion · novas referências", "horario": "diária, 9h39" },
+    { "id": "bravo-guidelines-diario", "titulo": "Bravo Interface Guidelines · checagem", "horario": "diária, 9h40" },
+    { "id": "revisor-workbench-diario", "titulo": "Workbench · revisor de código", "horario": "diária, 9h08" },
+    { "id": "ds-compare-diario", "titulo": "DS Compare · checagem Figma × Storybook", "horario": "diária, 9h45" },
+    { "id": "bravo-esteira", "titulo": "Workbench · esteira (Ready for dev)", "horario": "seg, qua e sex, 10h15" },
+    { "id": "checagem-caminhos-mb", "titulo": "MB Brain · checagem diária de caminhos", "horario": "diária, 8h" },
+    { "id": "resumo-semanal-mb", "titulo": "MB Brain · resumo semanal", "horario": "sextas, 16h" },
+    { "id": "fechamento-mensal-mb", "titulo": "MB Brain · fechamento mensal com métricas", "horario": "dia 1 de cada mês, 9h30" },
+    { "id": "limpeza-tmp-mensal", "titulo": "MB Brain · limpeza mensal de temporários (só relatório)", "horario": "dia 1 de cada mês, 9h" }
+  ]
+}

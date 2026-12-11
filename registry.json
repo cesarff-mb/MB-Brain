@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "updated": "2026-12-10",
+  "note": "Fonte única do MB Brain. Dono padrão: Cesar Ferreira (confirmar por ferramenta). Repo vazio = não confirmado. Campo app = página de entrada (relativa a MB/). Repo cesarff-mb/* vira link do GitHub.",
+  "tools": [
+    {
+      "id": "a11y-check",
+      "name": "MB Acessibilidade",
+      "path": "a11y-check",
+      "owner": "Cesar Ferreira",
+      "repo": "cesarff-mb/MB-Acessibilidade",
+      "status": "ativa",
+      "agendamento": "diário (agente a11y-manager)",
+      "agents": [
+        "a11y-manager"
+      ],
+      "skills": [
+        "a11y-check"
+      ],
+      "depends_on": [
+        "Figma (Web Core Components, Styles)",
+        "Storybook",
+        "Widgetbook (pendente)"
+      ],
+      "guidelines_card": false,
+      "purpose": "Auditoria de acessibilidade do DS (estilo Stark, WCAG 2.2 AA, NBR 17225 e eMAG): mostra violações, potenciais e aprovados, em duas etapas (Design e Dev).",
+      "app": "a11y-check/site/index.html",
+      "tarefas": [
+        "a11y-diario"
+      ]
+    },
+    {
+      "id": "copy-check",
+      "name": "MB Copy",
+      "path": "mb-copy",
+      "owner": "Cesar Ferreira",
+      "repo": "cesarff-mb/MB-Copy",
+      "status": "ativa",
+      "agendamento": "periódico (agente redator-mb)",
+      "agents": [
+        "redator-mb"
+      ],
+      "skills": [
+        "redator-mb"
+      ],
+      "depends_on": [
+        "Figma (squads)",
+        "guia de voz"
+      ],
+      "guidelines_card": false,
+      "purpose": "Revisa os textos do site, portal e app contra o guia de voz e tom, com squads do Figma, Mobile e Web, en/es e SEO.",
+      "app": "mb-copy/app/index.html",
+      "tarefas": []
+    },
+    {
+      "id": "ds-compare",
+      "name": "MB Compare",
+      "path": "mb-compare",
+      "owner": "Cesar Ferreira",
+      "repo": "cesarff-mb/MB-Compare",
+      "status": "ativa",
+      "agendamento": "diário (agente ds-compare-manager)",
+      "agents": [
+        "ds-compare-manager"
+      ],
+      "skills": [
+        "ds-compare"
+      ],
+      "depends_on": [
+        "Figma (libraries de componentes e Styles)",
+        "Storybook (storybook-ds-beta)",
+        "Widgetbook"
+      ],
+      "guidelines_card": false,
+      "aliases": [
+        "ds-compare-manager"
+      ],
+      "purpose": "Compara componentes entre Figma, Storybook e Widgetbook; lista o que existe em cada library e traz o resultado para sincronizar os componentes.",
+      "app": "mb-compare/ds-compare.html",
+      "tarefas": [
+        "ds-compare-diario"
+      ]
+    },
+    {
+      "id": "ds-site",
+      "name": "MB Interface Guidelines",
+      "path": "ds-site",
+      "owner": "Cesar Ferreira",
+      "repo": "cesarff-mb/MB-Interface-Guidelines",
+      "status": "ativa",
+      "agendamento": "diário 9h30 (agente bravo-guidelines)",
+      "agents": [
+        "bravo-guidelines"
+      ],
+      "skills": [
+        "bravo-guidelines",
+        "documentar-componente"
+      ],
+      "depends_on": [
+        "Figma (Web e Mobile Core, Styles, Registro de docs)",
+        "Storybook",
+        "MB Acessibilidade"
+      ],
+      "guidelines_card": true,
+      "aliases": [
+        "bravo-guidelines"
+      ],
+      "purpose": "Site de documentação do Design System (MB Interface Guidelines), separado em Web e Mobile, com foundations, docs de componentes e acessibilidade.",
+      "app": "ds-site/out/index.html",
+      "tarefas": [
+        "bravo-guidelines-diario"
+      ]
+    },
+    {
+      "id": "icon-lib",
+      "name": "MB Icons",
+      "path": "icon-lib",
+      "owner": "Cesar Ferreira",
+      "repo": "cesarff-mb/MB-Icons",
+      "status": "ativa",
+      "agendamento": "",
+      "agents": [],
+      "skills": [],
+      "depends_on": [
+        "artifact RNntMFNaVeaiAiqjX9ykAx"
+      ],
+      "guidelines_card": false,
+      "purpose": "Biblioteca de ícones exclusivos da Monte Bravo, com design no artifact e código no GitHub após a segunda aprovação.",
+      "app": "icon-lib/site/index.html",
+      "tarefas": []
+    },
+    {
+      "id": "mb_motion",
+      "name": "MB Motion Studio",
+      "path": "mb_motion",
+      "owner": "Cesar Ferreira",
+      "repo": "cesarff-mb/MB-Mobile-Animation",
+      "status": "ativa",
+      "agendamento": "diário (agente novos-efeitos)",
+      "agents": [
+        "novos-efeitos"
+      ],
+      "skills": [
+        "motion-mobile"
+      ],
+      "depends_on": [
+        "comentários do time",
+        "referências externas"
+      ],
+      "guidelines_card": false,
+      "purpose": "Motion Studio: biblioteca de efeitos de motion do DS, com referências, laboratório e aprovação em duas etapas antes de entrar na biblioteca.",
+      "app": "mb_motion/docs/estudio.html",
+      "tarefas": [
+        "novos-efeitos-diario"
+      ]
+    },
+    {
+      "id": "naming",
+      "name": "MB Naming Guide",
+      "path": "naming",
+      "owner": "Cesar Ferreira",
+      "repo": "cesarff-mb/MB-Naming",
+      "status": "ativa",
+      "agendamento": "",
+      "agents": [],
+      "skills": [
+        "naming-ds"
+      ],
+      "depends_on": [
+        "Figma (Web Core)"
+      ],
+      "guidelines_card": false,
+      "purpose": "Guia de naming conventions do Design System, com skill /naming-ds e visual igual aos outros apps.",
+      "app": "naming/site/index.html",
+      "tarefas": []
+    },
+    {
+      "id": "tables",
+      "name": "MB Tables",
+      "path": "tables",
+      "owner": "Cesar Ferreira",
+      "repo": "cesarff-mb/MB-Tables",
+      "status": "ativa",
+      "agendamento": "",
+      "agents": [],
+      "skills": [
+        "tabela-ds"
+      ],
+      "depends_on": [
+        "Figma (Web Product Patterns)",
+        "Aprovações do site"
+      ],
+      "guidelines_card": false,
+      "purpose": "Editor de tabelas do Web Product Patterns, com skill /tabela-ds. O Figma só é alterado pelas Aprovações do site.",
+      "app": "tables/site/index.html",
+      "tarefas": [
+        "mbtables-figma-types"
+      ]
+    },
+    {
+      "id": "time",
+      "name": "MB Teams",
+      "path": "time",
+      "owner": "Cesar Ferreira",
+      "repo": "cesarff-mb/MB-Time",
+      "status": "ativa",
+      "agendamento": "",
+      "agents": [],
+      "skills": [],
+      "depends_on": [
+        "time-pd.json"
+      ],
+      "guidelines_card": false,
+      "aliases": [
+        "MB Time"
+      ],
+      "purpose": "Cadastro do time de product designers (Teams e Pessoas, com papéis Admin, Editor e View). Gera o time-pd.json usado no Guidelines.",
+      "app": "time/site/index.html",
+      "tarefas": [
+        "mbtime-sync"
+      ]
+    },
+    {
+      "id": "workbench",
+      "name": "MB-Bravo Workbench",
+      "path": "workbench",
+      "owner": "Cesar Ferreira",
+      "repo": "cesarff-mb/MB-Bravo-Workbench",
+      "status": "ativa",
+      "agendamento": "seg/qua/sex 9h (bravo-esteira) e revisão (revisor-workbench)",
+      "agents": [
+        "bravo-esteira",
+        "revisor-workbench"
+      ],
+      "skills": [
+        "codigo-workbench",
+        "publicar-componente"
+      ],
+      "depends_on": [
+        "Figma (Web Core, Mobile Core, Web Product Patterns, Icons, Styles)"
+      ],
+      "guidelines_card": false,
+      "purpose": "Bravo Workbench: Storybook e Widgetbook próprios, com paridade, esteira de componentes e revisão de código pela skill /codigo-workbench.",
+      "app": "workbench/bravo-workbench.html",
+      "tarefas": [
+        "bravo-esteira",
+        "revisor-workbench-diario"
+      ]
+    }
+  ],
+  "agents_sem_pasta_mapeada": [],
+  "notas_para_revisar": []
+}
